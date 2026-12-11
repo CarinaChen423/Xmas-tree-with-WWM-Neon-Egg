@@ -1,0 +1,6 @@
+{
+  "name": "A Little Christmas Dream",
+  "description": "An interactive 3D dreamy pink and lavender Christmas tree controlled in real time by hand gestures through your webcam.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
