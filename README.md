@@ -1,7 +1,26 @@
-Simplified creation method: You can open Google AI Studio and enter the following prompt:
+Neon Egg PNG file:
 
-简易版制作：你可以打开Google AI Studio并输入以下指令：
+八音窍PNG文件：
+![Ornament 1](public/assets/aistudio/____1_______________217c28a2.png)
 
+
+## 🚀 How to Recreate / 如何制作
+
+### Step 1. Open Google AI Studio / 步骤一.打开谷歌AI Studio
+
+Visit https://aistudio.google.com/  / 网址 https://aistudio.google.com/ 
+
+### Step 2. Upload Assets / 步骤二.上传图片
+
+Upload the ornament PNG images. 上传装饰物的PNG照片
+
+### Step 3. Copy the Prompt / 步骤三.复制下面的指令
+
+Copy the following prompt into Google AI Studio Build mode. / 复制下面的指令到谷歌AI Studio的Build模式
+
+## 📋 Full AI Prompt
+
+```
 # Project: A Little Christmas Tree
 ## Interactive 3D Christmas Tree with Real-Time Hand Gesture Control
 
@@ -462,5 +481,5 @@ Before completing the project, verify:
 
 If any feature is not working, fix it before declaring the application complete.
 
-The final experience should be a beautiful, immersive, fully interactive pastel pink and lavender Christmas installation controlled entirely by natural hand gestures.
+The final experience should be a beautiful, immersive, fully interactive pastel pink and lavender Christmas installation controlled entirely by natural hand gestures. ```
 
